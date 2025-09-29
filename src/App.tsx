@@ -2,6 +2,8 @@ import { HeaderContact } from "./components/HeaderContact";
 import { HeroSection } from "./components/HeroSection/HeroSection";
 import { SchedulingSection } from "./components/SchedulingSection";
 import { PizzaFeastSection } from "./components/PizzaFeastSection";
+import { LovePizzaBanner } from "./components/LovePizzaBanner";
+import { OrderSection } from "./components/MenuSection";
 
 export function App() {
   return (
@@ -12,6 +14,8 @@ export function App() {
       </div>
       <SchedulingSection />
       <PizzaFeastSection />
+      <LovePizzaBanner />
+      <OrderSection />
     </div>
   )
 }
