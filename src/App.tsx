@@ -4,6 +4,7 @@ import { SchedulingSection } from "./components/SchedulingSection";
 import { PizzaFeastSection } from "./components/PizzaFeastSection";
 import { LovePizzaBanner } from "./components/LovePizzaBanner";
 import { OrderSection } from "./components/MenuSection";
+import { Footer } from "./components/Footer";
 
 export function App() {
   return (
@@ -16,6 +17,7 @@ export function App() {
       <PizzaFeastSection />
       <LovePizzaBanner />
       <OrderSection />
+      <Footer />
     </div>
   )
 }

@@ -8,7 +8,7 @@ export function HeaderContact() {
           <span className="bg-white rounded-full h-4 w-4 flex items-center justify-center">
             <MapPin size={12} className="text-[#B72A23]" />
           </span>{" "}
-          Escolha sua localização
+Escolha sua localização
         </li>
         <li className="text-white font-semibold text-base flex items-center gap-1">
           <span className="bg-white rounded-full h-4 w-4 flex items-center justify-center">

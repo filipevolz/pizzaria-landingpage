@@ -12,9 +12,9 @@ export function HeroSection () {
             src={tomatoImage} 
             alt="Decorative tomato branch"
           />
-          <Title>All the best <br /> things are round</Title>
+          <Title>Todas as melhores <br /> coisas são redondas</Title>
         </div>
-        <button className="bg-[#B72A23] font-semibold text-white w-[240px] h-[60px] rounded-3xl uppercase hover:bg-[#A01F1A] transition-colors duration-300 cursor-pointer">Order now</button>
+        <button className="bg-[#B72A23] font-semibold text-white w-[240px] h-[60px] rounded-3xl uppercase hover:bg-[#A01F1A] transition-colors duration-300 cursor-pointer">Peça agora</button>
       </main>
     </HeroSectionContainer>
   )

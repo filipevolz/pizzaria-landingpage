@@ -274,26 +274,26 @@ export function PizzaFeastSection() {
         </div>
 
         <div className='flex flex-col gap-6'>
-          <h3 id="main-title" className='text-[50px] font-medium text-[#B72A23] uppercase'>Feed the beast with <br /> a pizza feast</h3>
+          <h3 id="main-title" className='text-[50px] font-medium text-[#B72A23] uppercase'>Mate a fome com <br /> um banquete de pizza</h3>
           <ul id="features-list" className='grid grid-cols-2 gap-10'>
             <li className='flex flex-col gap-4 max-w-[350px] feature-item'>
               <img src={oilItalian} alt="Oil Italian" className='w-[80px] h-[80px]' />
-              <h4 className='text-[#2D2D2D] font-bold text-2xl'>Italian oil</h4>
+              <h4 className='text-[#2D2D2D] font-bold text-2xl'>Azeite Italiano</h4>
               <p className='text-[#555555] font-medium text-base'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, dolor officia sapiente obcaecati hic aut cupiditate, nihil accusamus vero eligendi laboriosam beatae.</p>
             </li>
             <li className='flex flex-col gap-4 max-w-[350px] mt-12 feature-item'>
               <img src={tomatoIcon} alt="Tomatoes" className='w-[80px] h-[80px]' />
-              <h4 className='text-[#2D2D2D] font-bold text-2xl'>Tomatoes</h4>
+              <h4 className='text-[#2D2D2D] font-bold text-2xl'>Tomates</h4>
               <p className='text-[#555555] font-medium text-base'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, dolor officia sapiente obcaecati hic aut cupiditate, nihil accusamus vero eligendi laboriosam beatae.</p>
             </li>
             <li className='flex flex-col gap-4 max-w-[350px] feature-item'>
               <img src={freshIngredientsIcon} alt="Fresh Ingredients" className='w-[100px] h-[80px]' />
-              <h4 className='text-[#2D2D2D] font-bold text-2xl'>Fresh Ingredients</h4>
+              <h4 className='text-[#2D2D2D] font-bold text-2xl'>Ingredientes Frescos</h4>
               <p className='text-[#555555] font-medium text-base'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, dolor officia sapiente obcaecati hic aut cupiditate, nihil accusamus vero eligendi laboriosam beatae.</p>
             </li>
             <li className='flex flex-col gap-4 max-w-[350px] mt-12 feature-item'>
               <img src={topChiefsIcon} alt="Top Chefs" className='w-[80px] h-[80px]' />
-              <h4 className='text-[#2D2D2D] font-bold text-2xl'>Top Chefs</h4>
+              <h4 className='text-[#2D2D2D] font-bold text-2xl'>Chefs de Elite</h4>
               <p className='text-[#555555] font-medium text-base'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, dolor officia sapiente obcaecati hic aut cupiditate, nihil accusamus vero eligendi laboriosam beatae.</p>
             </li>
           </ul>
@@ -302,7 +302,7 @@ export function PizzaFeastSection() {
 
       <div className='flex gap-10 mt-10 justify-between'>
         <div className='max-w-[350px] flex self-center flex-col gap-4'>
-          <h3 id="second-title" className='text-[50px] font-medium text-[#B72A23] uppercase'>Pizza with great taste</h3>
+          <h3 id="second-title" className='text-[50px] font-medium text-[#B72A23] uppercase'>Pizza com sabor incrível</h3>
           <p className='text-[#555555] font-medium text-base'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, dolor officia sapiente obcaecati hic aut cupiditate, nihil accusamus vero eligendi laboriosam beatae.</p>
         </div>
 
@@ -314,18 +314,18 @@ export function PizzaFeastSection() {
             <div className='flex flex-col items-center gap-2 text-[#B72A23]'>
               <span className='font-bold text-xl'>$39.00</span>
               <button className='flex items-center gap-1 text-sm font-bold'>
-                + Add to cart
+                + Adicionar ao carrinho
               </button>
             </div>
           </div>
           <div className='flex flex-col items-center gap-4 pizza-item' id='pizza-veggie'>
             <img src={pizzaVeggie} alt="Pizza Veggie" className='w-[320px] h-[300px]' id='pizza-veggie-img' />
-            <h4 className='text-[#B72A23] font-bold text-2xl'>Veggie</h4>
+            <h4 className='text-[#B72A23] font-bold text-2xl'>Vegetariana</h4>
             <p className='text-[#555555] font-medium text-base text-center'>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
             <div className='flex flex-col items-center gap-2 text-[#B72A23]'>
               <span className='font-bold text-xl'>$39.00</span>
               <button className='flex items-center gap-1 text-sm font-bold'>
-                + Add to cart
+                + Adicionar ao carrinho
               </button>
             </div>
           </div>
@@ -336,7 +336,7 @@ export function PizzaFeastSection() {
             <div className='flex flex-col items-center gap-2 text-[#B72A23]'>
               <span className='font-bold text-xl'>$39.00</span>
               <button className='flex items-center gap-1 text-sm font-bold'>
-                + Add to cart
+                + Adicionar ao carrinho
               </button>
             </div>
           </div>

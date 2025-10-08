@@ -28,12 +28,12 @@ export function SchedulingSection() {
             <div className="flex items-center gap-2">
               <Calendar className="w-5 h-5 text-[#B72A23]" />
               <label className="text-[#B72A23] font-bold text-sm uppercase tracking-wide">
-                Date
+                Data
               </label>
             </div>
             <input 
               type="text" 
-              defaultValue="Mon, 20 Jun 2022"
+              defaultValue="Seg, 20 Jun 2022"
               className="text-gray-600 text-base border-b border-gray-300 pb-1 bg-transparent focus:outline-none focus:border-[#B72A23] transition-colors"
             />
           </div>
@@ -43,7 +43,7 @@ export function SchedulingSection() {
             <div className="flex items-center gap-2">
               <Clock className="w-5 h-5 text-[#B72A23]" />
               <label className="text-[#B72A23] font-bold text-sm uppercase tracking-wide">
-                Time
+                Horário
               </label>
             </div>
             <input 
@@ -58,19 +58,19 @@ export function SchedulingSection() {
             <div className="flex items-center gap-2">
               <User className="w-5 h-5 text-[#B72A23]" />
               <label className="text-[#B72A23] font-bold text-sm uppercase tracking-wide">
-                Guests
+                Convidados
               </label>
             </div>
             <input 
               type="text" 
-              defaultValue="1 Adult"
+              defaultValue="1 Adulto"
               className="text-gray-600 text-base border-b border-gray-300 pb-1 bg-transparent focus:outline-none focus:border-[#B72A23] transition-colors"
             />
           </div>
 
           {/* Book Now Button */}
           <button className="bg-[#B72A23] hover:bg-[#A01F1A] text-white font-bold py-4 px-8 rounded-xl uppercase tracking-wide transition-colors duration-300 whitespace-nowrap">
-            Book Now
+            Reservar Agora
           </button>
         </div>
       </div>

@@ -1,0 +1,52 @@
+{
+  "pizzas": [
+    {
+      "id": 1,
+      "name": "Buffalo",
+      "price": 49,
+      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+    },
+    {
+      "id": 2,
+      "name": "Cappriciosa",
+      "price": 47,
+      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+    },
+    {
+      "id": 3,
+      "name": "Palermo",
+      "price": 38,
+      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+    },
+    {
+      "id": 4,
+      "name": "Margherita",
+      "price": 39,
+      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+    },
+    {
+      "id": 5,
+      "name": "Napolitano",
+      "price": 52,
+      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+    },
+    {
+      "id": 6,
+      "name": "Hawaiian",
+      "price": 53,
+      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+    },
+    {
+      "id": 7,
+      "name": "Bologneze",
+      "price": 35,
+      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+    },
+    {
+      "id": 8,
+      "name": "Vegetarian",
+      "price": 40,
+      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+    }
+  ]
+}
