@@ -4,49 +4,49 @@
       "id": 1,
       "name": "Buffalo",
       "price": 49,
-      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+      "ingredients": ["Molho de tomate", "mussarela", "azeite de oliva virgem", "manjericão fresco", "alho", "molho pesto", "sabores de maionese e ketchup"]
     },
     {
       "id": 2,
-      "name": "Cappriciosa",
+      "name": "Capricciosa",
       "price": 47,
-      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+      "ingredients": ["Molho de tomate", "mussarela", "azeite de oliva virgem", "manjericão fresco", "alho", "molho pesto", "sabores de maionese e ketchup"]
     },
     {
       "id": 3,
       "name": "Palermo",
       "price": 38,
-      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+      "ingredients": ["Molho de tomate", "mussarela", "azeite de oliva virgem", "manjericão fresco", "alho", "molho pesto", "sabores de maionese e ketchup"]
     },
     {
       "id": 4,
       "name": "Margherita",
       "price": 39,
-      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+      "ingredients": ["Molho de tomate", "mussarela", "azeite de oliva virgem", "manjericão fresco", "alho", "molho pesto", "sabores de maionese e ketchup"]
     },
     {
       "id": 5,
-      "name": "Napolitano",
+      "name": "Napolitana",
       "price": 52,
-      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+      "ingredients": ["Molho de tomate", "mussarela", "azeite de oliva virgem", "manjericão fresco", "alho", "molho pesto", "sabores de maionese e ketchup"]
     },
     {
       "id": 6,
-      "name": "Hawaiian",
+      "name": "Havaiana",
       "price": 53,
-      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+      "ingredients": ["Molho de tomate", "mussarela", "azeite de oliva virgem", "manjericão fresco", "alho", "molho pesto", "sabores de maionese e ketchup"]
     },
     {
       "id": 7,
-      "name": "Bologneze",
+      "name": "Bolonhesa",
       "price": 35,
-      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+      "ingredients": ["Molho de tomate", "mussarela", "azeite de oliva virgem", "manjericão fresco", "alho", "molho pesto", "sabores de maionese e ketchup"]
     },
     {
       "id": 8,
-      "name": "Vegetarian",
+      "name": "Vegetariana",
       "price": 40,
-      "ingredients": ["Tomato sauce", "mozzarella", "virgin olive oil", "fresh basil", "garlic", "pesto sos", "mayo and ketchup flavours"]
+      "ingredients": ["Molho de tomate", "mussarela", "azeite de oliva virgem", "manjericão fresco", "alho", "molho pesto", "sabores de maionese e ketchup"]
     }
   ]
 }
